@@ -1,7 +1,7 @@
-Preprocessing
+# Preprocessing
 
-Global analysis by PCA
+## Global analysis by PCA
 
-DEG analysis
+### DEG analysis
 
-Network
+####Network
