@@ -1,5 +1,5 @@
 * [[Home]]
-  * [[Getting started|Home#Introduction]]
+  * [[Introduction|Home#Introduction]]
   * [[Preprocessing|Home#Preprocessing]]
 * [[Differential Expression Analysis]]
   * [[Alignment|Home#alignment]]
