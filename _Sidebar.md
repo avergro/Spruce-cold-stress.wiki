@@ -2,6 +2,4 @@
   * [[Introduction|Home#Introduction]]
   * [[Preprocessing|Home#Preprocessing]]
 * [[Differential Expression Analysis]]
-  * [[Alignment|Home#alignment]]
-  * [[Images|Home#images]]
-  * [[Videos|Home##video]]
+ 
