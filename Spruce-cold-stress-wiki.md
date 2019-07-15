@@ -12,10 +12,10 @@ Reads preprocessing and quality assessment of raw data was performed as in Delho
 
 For differential expression analysis and to obtain normalized variance stabilizing transformation (VST) expression values  DESeq2-1.16.1 package (Love et al., 2014) was used. To avoid shrinkage effect for differential expression analysis first foreach analyzed tissue by means of PCA analysis the variance between replicates was analyzed and potential outliers identified. For Needles were for each condition there are five biological replicates and in total six samples were considered outliers. For Roots none of the samples was considered as outliers. For Arabidopsis leaves samples two were considered outliers. For reproducibility of these results scripts are available here https://github.com/avergro/Spruce-cold-stress. For all the tissues to analyze the expression profiles by heatmaps or line plots with SD error bars all the samples were used.
 
-## Regulatory network (RG)
+## Regulatory network 
 
 We performed a regulatory network analysis combining co-expression and promoter motif analysis of all identified cold responsive genes (COR) genes. 
-To build RG we got the co-expression values between all the identified COR genes and identified TF from Norway spruce.
+To build the regulatory network we got the co-expression values between all the identified COR genes and identified TF from Norway spruce.
 For network co-expresion analysis all needles and roots spruce data were normalized together following the same followed steps to analyze needles and roots by separate. Then, Spearman correlation values were obtained between 6729 DEGs including 290 TFs and 6439 COR targets genes were filtered by corrected FDR P-values < 0.01 and correlation values > 0.8. 
 
 Start codon upstream regions of Norway spruce gene models were obtained from the FTP web site available in ConGenIE and dropped all of them at the same lengths (1 Kb) using a Perl script. 
