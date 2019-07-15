@@ -14,6 +14,6 @@ For network co-expresion analysis all needles and roots spruce data were normali
 
 ## References
 
-Delhomme et. al. (2014) Guidelines for RNA-Seq data analysis. EpyGeneSys Protocol (prot 67). [WWW document] URL https://http://www.epigenesys.eu/en/protocols/bio-informatics/1283-guidelines-for-rna-seq-data-analysis 
+Delhomme et. al. (2014) Guidelines for RNA-Seq data analysis. EpyGeneSys Protocol (prot 67). https://http://www.epigenesys.eu/en/protocols/bio-informatics/1283-guidelines-for-rna-seq-data-analysis 
 
 Levitt J (1980) Responses of plants to environmental stresses / Vol.1, Chilling, freezing and high temperature stresses, Ed 2nd ed. Academic Press, New York ; London
