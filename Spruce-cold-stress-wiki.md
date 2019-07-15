@@ -5,7 +5,7 @@ Here with the aim of characterizing the transcriptome involved in cold acclimati
 ***
 ## Preprocessing
 
-bla bla preprocesing
+Reads preprocessing and quality assessment of raw data was performed as in Delhomme et. al. (2014) following the standard guidelines http://www.epigenesys.eu/en/protocols/bio-informatics/1283-guidelines-for-rna-seq-data-analysis using FastQC for quality control and SortmeRNA-2.0 to filter RNA contaminants (Kopylova et al., 2012). Trimmomatic-0.022 (Bolger et al., 2014) was used for trimming and adapter removal and STAR for read alignments (Dobin et al., 2013). To summarize read counts per transcript and obtain count data we used HTSeq (Anders et al., 2015) and to identify candidate genes that were differentially expressed and to obtain variance stabilizing transformation (VST) normalized expression values we used DESeq2-1.16.1 package (Love et al., 2014).
 
  
 ## Differential Expression Analysis
