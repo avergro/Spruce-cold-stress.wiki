@@ -18,7 +18,8 @@ We performed a regulatory network analysis combining co-expression and promoter 
 To build the regulatory network we got the co-expression values between all the identified COR genes and identified TF from Norway spruce.
 For network co-expresion analysis all needles and roots spruce data were normalized together following the same followed steps to analyze needles and roots by separate. Then, Spearman correlation values were obtained between 6729 DEGs including 290 TFs and 6439 COR targets genes were filtered by corrected FDR P-values < 0.01 and correlation values > 0.8. 
 
-#perl FILTER_by_cor_and_ajust_pvule.pl 0.5 0.01 input_file | wc -l
+#Filtering correlations by Spearman and corrected Pvalues
+`perl FILTER_by_cor_and_ajust_pvule.pl 0.5 0.01 input_file > output_file`
 
 Start codon upstream regions of Norway spruce gene models were obtained from the FTP web site available in ConGenIE and dropped all of them at the same lengths (1 Kb) using a Perl script. 
 
