@@ -26,7 +26,7 @@ Start codon upstream regions of Norway spruce gene models were obtained from the
 
 _#Triming promoters sequences (1 Kb)_
  
-`perl Triming_promotors_lengths.pl > output_1Kb_upstream`
+`perl Triming_promoters_lengths.pl > output_1Kb_upstream`
 
 Genes with upstream regions shorter than 1Kb were excluded of the analysis. 
 
