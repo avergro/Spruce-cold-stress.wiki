@@ -10,11 +10,7 @@ Reads preprocessing and quality assessment of raw data was performed as in Delho
  
 ## Differential Expression Analysis
 
-For differential expression analysis and to obtain normalized variance stabilizing transformation (VST) expression values  DESeq2-1.16.1 package (Love et al., 2014) was used. To avoid shrinkage effect for differential expression analysis first foreach analyzed tissue by means of PCA analysis the variance between replicates was analyzed and potential outliers identified. For reproducibility of these results scripts are available here https://github.com/avergro/Spruce-cold-stress  
-For Needles were for each condition there are five biological replicates samples P1554_130, P1554_135, P1554_142, P1554_119, P1554_116 and P1554_105 were considered outliers. 
-For Roots none of the samples was considered as outliers. 
-For Arabidopsis leaves samples control_1 and 3d_2 were considered outliers.
-For all the tissues to analyze the expression profiles by heatmaps or line plots with SD error bars all the samples were used.
+For differential expression analysis and to obtain normalized variance stabilizing transformation (VST) expression values  DESeq2-1.16.1 package (Love et al., 2014) was used. To avoid shrinkage effect for differential expression analysis first foreach analyzed tissue by means of PCA analysis the variance between replicates was analyzed and potential outliers identified. For Needles were for each condition there are five biological replicates and in total six samples were considered outliers. For Roots none of the samples was considered as outliers. For Arabidopsis leaves samples two were considered outliers. For reproducibility of these results scripts are available here https://github.com/avergro/Spruce-cold-stress. For all the tissues to analyze the expression profiles by heatmaps or line plots with SD error bars all the samples were used.
 
 ## Regulatory network
 
