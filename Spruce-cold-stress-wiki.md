@@ -4,6 +4,9 @@ Here with the aim of characterizing the transcriptome involved in cold acclimati
 
 ***
 ## Preprocessing
+
+bla bla preprocesing
+
  
 ## Differential Expression Analysis
 
