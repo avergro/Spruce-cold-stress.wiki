@@ -5,12 +5,20 @@ Here with the aim of characterizing the transcriptome involved in cold acclimati
 ***
 ## Preprocessing
 
-Reads preprocessing and quality assessment of raw data was performed as in Delhomme et. al. (2014) following the standard guidelines using FastQC for quality control and SortmeRNA-2.0 to filter RNA contaminants (Kopylova et al., 2012). Trimmomatic-0.022 (Bolger et al., 2014) was used for trimming and adapter removal and STAR for read alignments (Dobin et al., 2013). To summarize read counts per transcript and obtain count data we used HTSeq (Anders et al., 2015) and to identify candidate genes that were differentially expressed and to obtain variance stabilizing transformation (VST) normalized expression values we used DESeq2-1.16.1 package (Love et al., 2014).
+Reads preprocessing and quality assessment of raw data was performed as in Delhomme et. al. (2014) following the standard guidelines using FastQC for quality control and SortmeRNA-2.0 to filter RNA contaminants (Kopylova et al., 2012). Trimmomatic-0.022 (Bolger et al., 2014) was used for trimming and adapter removal and STAR for read alignments (Dobin et al., 2013). To summarize read counts per transcript and obtain count data we used HTSeq (Anders et al., 2015)
 
  
 ## Differential Expression Analysis
 
+For differential expression analysis and to obtain normalized variance stabilizing transformation (VST) expression values  DESeq2-1.16.1 package (Love et al., 2014) was used. Foreach analyzed tissue by means of PCA analysis the variance between replicates was analyzed and for reproducibility of results these scripts are available.  
+
+## Regulatory network
+
 For network co-expresion analysis all needles and roots spruce data were normalized together following the same followed steps to analyze needles and roots by separate. Then, Spearman correlation values were obtained and filtered by corrected P-value and correlation values.
+
+The upstream regions of Norway spruce gene models were obtained from the FTP web site available in ConGenIE and dropped all of them at the same lengths using a Perl script. Genes with upstream regions shorter than 1Kb were excluded of the analysis. In total 37621 upstream regions were analyzed. Counts of the different analyzed motifs in the promoter regions were obtained with the stand-alone version of PatMatch (Yan et al., 2005). Confidence intervals (CI) for each consensus motif were obtained and thereby over-representations were defined. A motif was considered over-represented in a target gene promoter if was present in a upstream region more than the respective CI upper bound (Chawade et al., 2007). We got the co-expression values between all the identified COR genes and identified TF from Norway spruce. Spearman correlations values and FDR corrected P-values were obtained. A regulatory interaction in our network was obtained by the combination of a co-expression data and over-representation of binding motifs. So, if a pair TF-Target gene overcome a correlation threshold and the target gene has an over-representation of the motif, which recognize the TF in the promoter, then these TF-Target gene pair make up a regulatory interaction in our regulatory network. The network analysis was performed with R scripts and Pajek software (Nooy et al., 2005).
+ 
+
 
 ## References
 Anders S, Pyl PT, Huber W (2015) HTSeq--a Python framework to work with high-throughput sequencing data. Bioinformatics 31: 166-169
