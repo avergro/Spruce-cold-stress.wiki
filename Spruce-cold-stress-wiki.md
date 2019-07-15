@@ -12,19 +12,18 @@ Reads preprocessing and quality assessment of raw data was performed as in Delho
 
 For differential expression analysis and to obtain normalized variance stabilizing transformation (VST) expression values  DESeq2-1.16.1 package (Love et al., 2014) was used. To avoid shrinkage effect for differential expression analysis first foreach analyzed tissue by means of PCA analysis the variance between replicates was analyzed and potential outliers identified. For Needles were for each condition there are five biological replicates and in total six samples were considered outliers. For Roots none of the samples was considered as outliers. For Arabidopsis leaves samples two were considered outliers. For reproducibility of these results scripts are available here https://github.com/avergro/Spruce-cold-stress. For all the tissues to analyze the expression profiles by heatmaps or line plots with SD error bars all the samples were used.
 
-## Regulatory network
+## Regulatory network (RG)
 
-For network co-expresion analysis all needles and roots spruce data were normalized together following the same followed steps to analyze needles and roots by separate. Then, Spearman correlation values were obtained and filtered by corrected P-value and correlation values.
+We performed a regulatory network analysis combining co-expression and promoter motif analysis of all identified cold responsive genes (COR) genes. 
+To build RG we got the co-expression values between all the identified COR genes and identified TF from Norway spruce.
+For network co-expresion analysis all needles and roots spruce data were normalized together following the same followed steps to analyze needles and roots by separate. Then, Spearman correlation values were obtained between 6729 DEGs including 290 TFs and 6439 COR targets genes were filtered by corrected FDR P-values < 0.01 and correlation values > 0.8. 
 
 Start codon upstream regions of Norway spruce gene models were obtained from the FTP web site available in ConGenIE and dropped all of them at the same lengths (1 Kb) using a Perl script. 
 
-Genes with upstream regions shorter than 1Kb were excluded of the analysis. 
-
-In total 37621 upstream regions were analyzed. Counts of the different analyzed motifs in the promoter regions were obtained with the stand-alone version of PatMatch (Yan et al., 2005). 
-
-Confidence intervals (CI) for each consensus motif were obtained and thereby over-representations were defined. A motif was considered over-represented in a target gene promoter if was present in a upstream region more than the respective CI upper bound (Chawade et al., 2007). We got the co-expression values between all the identified COR genes and identified TF from Norway spruce. Spearman correlations values and FDR corrected P-values were obtained. A regulatory interaction in our network was obtained by the combination of a co-expression data and over-representation of binding motifs. So, if a pair TF-Target gene overcome a correlation threshold and the target gene has an over-representation of the motif, which recognize the TF in the promoter, then these TF-Target gene pair make up a regulatory interaction in our regulatory network. The network analysis was performed with R scripts and Pajek software (Nooy et al., 2005).
+Genes with upstream regions shorter than 1Kb were excluded of the analysis. In total 37621 upstream regions were analyzed. Counts of the different analyzed motifs in the promoter regions were obtained with the stand-alone version of PatMatch (Yan et al., 2005). Then, confidence intervals (CI) for each consensus motif were obtained and thereby over-representations were defined. A motif was considered over-represented in a target gene promoter if was present in a upstream region more than the respective CI upper bound (Chawade et al., 2007). 
+A regulatory interaction in our network was obtained by the combination of a co-expression data and over-representation of binding motifs. So, if a pair TF-Target gene overcome a correlation threshold and the target gene has an over-representation of the motif, which recognize the TF in the promoter, then these TF-Target gene pair make up a regulatory interaction in our regulatory network. The network analysis was performed with R scripts and Pajek software (Nooy et al., 2005).
  
-
+Regulatory interactions between TF was allowed.
 
 ## References
 Anders S, Pyl PT, Huber W (2015) HTSeq--a Python framework to work with high-throughput sequencing data. Bioinformatics 31: 166-169
