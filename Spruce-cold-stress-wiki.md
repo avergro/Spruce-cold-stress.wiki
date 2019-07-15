@@ -17,7 +17,7 @@ For all the tissues to analyze the expression profiles by heatmaps or line plots
 ## Regulatory network 
 
 We performed a regulatory network analysis combining co-expression and promoter motif analysis of all identified cold responsive genes (COR) genes. 
-To build the regulatory network we got the co-expression values between all the identified COR genes and identified TF from Norway spruce.
+We got the co-expression values between all the identified COR genes and identified TF from Norway spruce.
 For network co-expresion analysis all needles and roots spruce data were normalized together following the same followed steps to analyze needles and roots by separate. Then, Spearman correlation values were obtained between 6729 DEGs including 290 TFs and 6439 COR targets genes were filtered by corrected FDR P-values < 0.01 and correlation values > 0.8. 
 
 _#Filtering correlations by Spearman and corrected Pvalues_
