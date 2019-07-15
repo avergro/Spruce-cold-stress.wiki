@@ -24,7 +24,12 @@ _#Filtering correlations by Spearman and corrected Pvalues_
 
 Start codon upstream regions of Norway spruce gene models were obtained from the FTP web site available in ConGenIE and dropped all of them at the same lengths (1 Kb) using a Perl script. 
 
-Genes with upstream regions shorter than 1Kb were excluded of the analysis. In total 37621 upstream regions were analyzed. Counts of the different analyzed motifs in the promoter regions were obtained with the stand-alone version of PatMatch (Yan et al., 2005). Then, confidence intervals (CI) for each consensus motif were obtained and thereby over-representations were defined. A motif was considered over-represented in a target gene promoter if was present in a upstream region more than the respective CI upper bound (Chawade et al., 2007). 
+_#Triming promoters sequences (1 Kb) 
+`perl Triming_promotors_lengths.pl > output_1Kb_upstream`
+
+Genes with upstream regions shorter than 1Kb were excluded of the analysis. 
+
+In total 37621 upstream regions were analyzed. Counts of the different analyzed motifs in the promoter regions were obtained with the stand-alone version of PatMatch (Yan et al., 2005). Then, confidence intervals (CI) for each consensus motif were obtained and thereby over-representations were defined. A motif was considered over-represented in a target gene promoter if was present in a upstream region more than the respective CI upper bound (Chawade et al., 2007). 
 A regulatory interaction in our network was obtained by the combination of a co-expression data and over-representation of binding motifs. So, if a pair TF-Target gene overcome a correlation threshold and the target gene has an over-representation of the motif, which recognize the TF in the promoter, then these TF-Target gene pair make up a regulatory interaction in our regulatory network. Regulatory interactions between TF was allowed. So if a TF has over-represented cold response Cis elements in the promoter and also has co-expression values > 0.8 both TFs form a regulatory interaction.
  
 
