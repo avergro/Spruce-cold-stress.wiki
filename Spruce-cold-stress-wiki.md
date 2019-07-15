@@ -24,7 +24,8 @@ _#Filtering correlations by Spearman and corrected Pvalues_
 
 Start codon upstream regions of Norway spruce gene models were obtained from the FTP web site available in ConGenIE and dropped all of them at the same lengths (1 Kb) using a Perl script. 
 
-_#Triming promoters sequences (1 Kb) 
+_#Triming promoters sequences (1 Kb)_
+ 
 `perl Triming_promotors_lengths.pl > output_1Kb_upstream`
 
 Genes with upstream regions shorter than 1Kb were excluded of the analysis. 
